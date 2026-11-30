@@ -1,16 +1,26 @@
 {
-  "name": "리젤 비서실",
-  "short_name": "리젤 비서실",
-  "description": "양군의 공모전·경품·전자책·일정 현황판",
+  "name": "리젤 · 양군 AI 오피스",
+  "short_name": "양군 AI 오피스",
+  "description": "양군의 AI 비서실 — 오피스 맵·대시보드·일정·작업실·바로가기",
   "lang": "ko",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#F6F2EA",
-  "theme_color": "#F6F2EA",
+  "background_color": "#F6F1E7",
+  "theme_color": "#F6F1E7",
   "icons": [
-    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }

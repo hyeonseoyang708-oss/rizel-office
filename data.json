@@ -1,14 +1,14 @@
 {
   "meta": {
-    "title": "리젤 비서실",
+    "title": "리젤 · 양군 AI 오피스",
     "owner": "양군",
     "generatedAt": "2026-12-01",
     "generatedAtLabel": "12.01",
-    "asOf": "2026-12-01 06:20 (KST)",
+    "asOf": "2026-12-01 06:55 (KST)",
     "source": "documents/contest_prize_ledger.md · memory/topics/ · scheduled-actions/",
     "bubble": {
       "name": "리젤",
-      "line": "오늘도 열일 중!",
+      "line": "오늘 HJC 300만 09:05 발송!",
       "sub": "12월 첫날 — 발표 3건·발송 1건 확인할게"
     },
     "dDay": {
@@ -17,6 +17,158 @@
       "date": "2026-12-28"
     },
     "subtitle": "양군의 작업 현황판"
+  },
+  "office": {
+    "stage": "assets/office-map.png",
+    "alt": "따뜻한 나무 벽과 큰 창이 있는 미니어처 오피스 — 왼쪽 대회의실, 가운데 리젤 지휘실과 요원 책상, 오른쪽 라운지",
+    "hero": {
+      "title": "오늘, 요원 5명이 대기 중이에요",
+      "sub": "방을 눌러 보세요. 구역을 탭하면 그 자리의 상황이 열려요."
+    },
+    "zones": [
+      {
+        "id": "meeting",
+        "emoji": "🏛️",
+        "label": "대회의실",
+        "sub": "공모전",
+        "sheet": "contest",
+        "left": 4.5,
+        "top": 34,
+        "width": 29.5,
+        "height": 50
+      },
+      {
+        "id": "command",
+        "emoji": "💙",
+        "label": "리젤 지휘실",
+        "sub": "컨트롤타워",
+        "sheet": "rizel",
+        "left": 32.5,
+        "top": 25,
+        "width": 31,
+        "height": 61
+      },
+      {
+        "id": "lounge",
+        "emoji": "☕",
+        "label": "라운지",
+        "sub": "설문·경품",
+        "sheet": "survey",
+        "left": 63,
+        "top": 34,
+        "width": 33.5,
+        "height": 52
+      }
+    ],
+    "agents": [
+      {
+        "id": "rizel",
+        "name": "리젤",
+        "role": "지휘실 · 컨트롤타워",
+        "line": "오늘 HJC 300만 09:05 발송!",
+        "x": 56.5,
+        "y": 67,
+        "sheet": "rizel",
+        "look": "leader",
+        "glow": true,
+        "bubbleSide": "right"
+      },
+      {
+        "id": "cue",
+        "name": "Cue",
+        "role": "요원 책상",
+        "line": "일정·할 일 11건 체크 중",
+        "x": 45.5,
+        "y": 43,
+        "sheet": "cue",
+        "look": "blue",
+        "app": "Cue"
+      },
+      {
+        "id": "vooy",
+        "name": "Vooy",
+        "role": "라운지",
+        "line": "설문·경품 18건 대기 중",
+        "x": 73.5,
+        "y": 61.5,
+        "sheet": "vooy",
+        "look": "green",
+        "app": "Vooy"
+      },
+      {
+        "id": "contest",
+        "name": "공모전 팀",
+        "role": "대회의실",
+        "line": "16건 진행 · VIVID 500만!",
+        "x": 22.5,
+        "y": 55,
+        "sheet": "contest",
+        "look": "pink"
+      },
+      {
+        "id": "ebook",
+        "name": "전자책 팀",
+        "role": "요원 책상",
+        "line": "그로블 26종 · 정산 9,458원",
+        "x": 52,
+        "y": 50.5,
+        "sheet": "ebook",
+        "look": "teal"
+      }
+    ]
+  },
+  "tasks": {
+    "owners": ["리젤", "Cue", "Vooy", "양군"],
+    "seed": [
+      {
+        "id": "t-nonuh",
+        "title": "논어와21세기 필사 과제",
+        "meta": "12/03 24:00 마감 · 원문 정리 PDF 정리해 둠",
+        "owner": "리젤",
+        "status": "wait",
+        "at": "12-01 06:20"
+      },
+      {
+        "id": "t-culture-pass",
+        "title": "청년문화예술패스 20만 원 신청",
+        "meta": "12/01 10:00 오픈 · 본인 인증 필요",
+        "owner": "양군",
+        "status": "wait",
+        "at": "12-01 06:20"
+      },
+      {
+        "id": "t-toss-ad",
+        "title": "토스 미니앱 광고 그룹 ID 3개 등록",
+        "meta": "콘솔 작업 · 12/26까지 자연유입 500명 조건",
+        "owner": "양군",
+        "status": "wait",
+        "at": "12-01 06:20"
+      },
+      {
+        "id": "t-hjc",
+        "title": "HJC 헬멧 초안 09:05 발송",
+        "meta": "12/01 예약 스케줄 · 「능선」 그래픽",
+        "owner": "리젤",
+        "status": "doing",
+        "at": "12-01 06:20"
+      },
+      {
+        "id": "t-sungkyunkwan",
+        "title": "성균관대 AI x Seoul 접수",
+        "meta": "11/30 접수 완료 · 12/13 마감 공모",
+        "owner": "Cue",
+        "status": "done",
+        "at": "11-30 18:40"
+      },
+      {
+        "id": "t-office-open",
+        "title": "리젤 비서실 → 양군 AI 오피스 오픈",
+        "meta": "오피스 맵 V2 배포 · 작업실 탭 추가",
+        "owner": "리젤",
+        "status": "done",
+        "at": "12-01 06:50"
+      }
+    ]
   },
   "kpi": [
     {
@@ -97,7 +249,7 @@
         {
           "name": "AI x Seoul 혁신 콘텐츠 「3분의 골목」",
           "meta": "마감 12/13 23:59 · 대상 100만 · 최우수 50만 · 우수 30만",
-          "status": "진행 — 유튜브 일부공개 업로드 후 발송"
+          "status": "접수완료 11/30 · 발표 12/13"
         },
         {
           "name": "KOTRA 수출 1조 달러 아이디어",
@@ -299,14 +451,14 @@
       "tint": "#FBF1DD",
       "badge": "11개 일정",
       "preview": [
-        "12/02 10:00 융복합 최우수상 발표",
-        "12/03~04 발표·시상식 4건",
+        "12/02 융복합 최우수상 발표",
+        "12/03~04 발표 4건",
         "12/28 입대 — D-27"
       ],
       "items": [
         {
           "name": "HJC 헬멧 초안 발송",
-          "meta": "12/01(화) 09:05 · 예약 스케줄 · 첨부 「양현서_능선.jpg」",
+          "meta": "12/01(화) 09:05 · 예약 스케줄 · 첨부 「능선.jpg」",
           "status": "오늘"
         },
         {
@@ -364,6 +516,18 @@
   ],
   "links": [
     {
+      "emoji": "🤖",
+      "name": "Cue",
+      "desc": "AI 비서 앱 열기",
+      "url": "https://apps.apple.com/kr/app/cue-by-manus/id6808613358"
+    },
+    {
+      "emoji": "💚",
+      "name": "Vooy",
+      "desc": "AI 비서 앱 열기",
+      "url": "https://apps.apple.com/kr/app/vooy/id6800661620"
+    },
+    {
       "emoji": "🧵",
       "name": "Threads",
       "desc": "@millionwonstart",
@@ -418,7 +582,7 @@
       "url": "https://www.youthculturepass.or.kr"
     },
     {
-      "emoji": "🇰🇷",
+      "emoji": "🗺️",
       "name": "대한민국 구석구석",
       "desc": "관광공사 설문·이벤트",
       "url": "https://korean.visitkorea.or.kr"
