@@ -32,10 +32,10 @@
         "label": "대회의실",
         "sub": "공모전",
         "sheet": "contest",
-        "left": 5.5,
-        "top": 36,
-        "width": 28,
-        "height": 47
+        "left": 8,
+        "top": 37.5,
+        "width": 24.5,
+        "height": 42
       },
       {
         "id": "command",
@@ -45,8 +45,8 @@
         "sheet": "rizel",
         "left": 34,
         "top": 27,
-        "width": 27.5,
-        "height": 60
+        "width": 27,
+        "height": 58
       },
       {
         "id": "lounge",
@@ -54,10 +54,10 @@
         "label": "라운지",
         "sub": "설문·경품",
         "sheet": "survey",
-        "left": 62.5,
-        "top": 38,
-        "width": 33,
-        "height": 46
+        "left": 63,
+        "top": 38.5,
+        "width": 29,
+        "height": 43
       }
     ],
     "agents": [
