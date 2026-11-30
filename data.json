@@ -32,10 +32,10 @@
         "label": "대회의실",
         "sub": "공모전",
         "sheet": "contest",
-        "left": 4.5,
-        "top": 34,
-        "width": 29.5,
-        "height": 50
+        "left": 5.5,
+        "top": 36,
+        "width": 28,
+        "height": 47
       },
       {
         "id": "command",
@@ -43,10 +43,10 @@
         "label": "리젤 지휘실",
         "sub": "컨트롤타워",
         "sheet": "rizel",
-        "left": 32.5,
-        "top": 25,
-        "width": 31,
-        "height": 61
+        "left": 34,
+        "top": 27,
+        "width": 27.5,
+        "height": 60
       },
       {
         "id": "lounge",
@@ -54,10 +54,10 @@
         "label": "라운지",
         "sub": "설문·경품",
         "sheet": "survey",
-        "left": 63,
-        "top": 34,
-        "width": 33.5,
-        "height": 52
+        "left": 62.5,
+        "top": 38,
+        "width": 33,
+        "height": 46
       }
     ],
     "agents": [
@@ -66,8 +66,8 @@
         "name": "리젤",
         "role": "지휘실 · 컨트롤타워",
         "line": "오늘 HJC 300만 09:05 발송!",
-        "x": 56.5,
-        "y": 67,
+        "x": 56,
+        "y": 66,
         "sheet": "rizel",
         "look": "leader",
         "glow": true,
@@ -78,8 +78,8 @@
         "name": "Cue",
         "role": "요원 책상",
         "line": "일정·할 일 11건 체크 중",
-        "x": 45.5,
-        "y": 43,
+        "x": 44,
+        "y": 47,
         "sheet": "cue",
         "look": "blue",
         "app": "Cue"
@@ -89,8 +89,8 @@
         "name": "Vooy",
         "role": "라운지",
         "line": "설문·경품 18건 대기 중",
-        "x": 73.5,
-        "y": 61.5,
+        "x": 71.5,
+        "y": 60,
         "sheet": "vooy",
         "look": "green",
         "app": "Vooy"
@@ -100,8 +100,8 @@
         "name": "공모전 팀",
         "role": "대회의실",
         "line": "16건 진행 · VIVID 500만!",
-        "x": 22.5,
-        "y": 55,
+        "x": 24,
+        "y": 56,
         "sheet": "contest",
         "look": "pink"
       },
@@ -110,15 +110,20 @@
         "name": "전자책 팀",
         "role": "요원 책상",
         "line": "그로블 26종 · 정산 9,458원",
-        "x": 52,
-        "y": 50.5,
+        "x": 59.5,
+        "y": 50,
         "sheet": "ebook",
         "look": "teal"
       }
     ]
   },
   "tasks": {
-    "owners": ["리젤", "Cue", "Vooy", "양군"],
+    "owners": [
+      "리젤",
+      "Cue",
+      "Vooy",
+      "양군"
+    ],
     "seed": [
       {
         "id": "t-nonuh",
