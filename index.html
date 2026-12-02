@@ -839,7 +839,8 @@
   }
   function renderCal(){
     var items = calItems();
-    $('#calCount').textContent = '총 ' + items.length + '건 · 12.28 입대 D-27';
+    var dd = (data.meta && data.meta.dDay) || {};
+    $('#calCount').textContent = '총 ' + items.length + '건 · ' + (dd.date ? dd.date.slice(5).replace('-','.') : '12.28') + ' 입대 ' + (dd.value || 'D-27');
     $('#calList').innerHTML = items.map(function(it){
       var d = dateChip(it.name + ' ' + it.meta);
       return '<div class="cal-row"><div class="cal-date"><b>'+esc(d.d)+'</b>'+esc(d.y)+'</div>'
