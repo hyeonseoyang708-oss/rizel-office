@@ -718,7 +718,8 @@
   var $$ = function(s,r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
   function esc(s){ return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
 
-  var STORE_TASKS = 'yanggunOffice.tasks.v1';
+  // v2: 2026-12-04 저녁 동기화에서 작업실 기본값을 현재 진행분으로 교체(이전 v1 저장분은 그대로 보존)
+  var STORE_TASKS = 'yanggunOffice.tasks.v2';
   var STORE_SOODAM = 'yanggunOffice.soodam.v1';
 
   /* ───────── top meta ───────── */
